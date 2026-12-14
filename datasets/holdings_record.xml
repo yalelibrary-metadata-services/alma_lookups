@@ -1,42 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Total number of records across all SIP queries: 8 -->
-<searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/" xmlns:marc="http://www.loc.gov/MARC21/slim"><version>1.2</version><numberOfRecords>8</numberOfRecords><records><record>
+<!-- Total number of records across all SIP queries: 7 -->
+<searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/" xmlns:marc="http://www.loc.gov/MARC21/slim"><version>1.2</version><numberOfRecords>7</numberOfRecords><records><record>
       <recordSchema>marcxml</recordSchema>
       <recordPacking>xml</recordPacking>
       <recordData>
         <marc:record>
-          <marc:leader>00413ngm a22001335a 4500</marc:leader>
-          <marc:controlfield tag="001">991011410271408651</marc:controlfield>
-          <marc:controlfield tag="008">261116s1959    xx |          000 m|und d</marc:controlfield>
+          <marc:leader>00398ngm a22001455a 4500</marc:leader>
+          <marc:controlfield tag="001">991011418733708651</marc:controlfield>
+          <marc:controlfield tag="008">261214s1976    xx |          000 m|und d</marc:controlfield>
           <marc:datafield ind1=" " ind2=" " tag="099">
-            <marc:subfield code="a">007922-1</marc:subfield>
+            <marc:subfield code="a">007226-5</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="0" ind2="0" tag="245">
-            <marc:subfield code="a">[Home Movies -- Emmons, C. 01. Kids at home, ca. 1959]</marc:subfield>
+            <marc:subfield code="a">Jocko's New Haven</marc:subfield>
             <marc:subfield code="h">[motion picture].</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2="3" tag="264">
-            <marc:subfield code="c">1959.</marc:subfield>
+            <marc:subfield code="c">1976.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="300">
             <marc:subfield code="a">1 reel ;</marc:subfield>
-            <marc:subfield code="c">8mm.</marc:subfield>
+            <marc:subfield code="c">16mm.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="500">
-            <marc:subfield code="a">Color/BW MOS Orig. Rev. Pos.</marc:subfield>
+            <marc:subfield code="a">BW Composite Print.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="506">
             <marc:subfield code="a">Usage restricted.</marc:subfield>
           </marc:datafield>
+          <marc:datafield ind1="1" ind2=" " tag="700">
+            <marc:subfield code="a">Leger, Jackie</marc:subfield>
+            <marc:subfield code="9">no_linkage</marc:subfield>
+          </marc:datafield>
           <marc:datafield ind1="8" ind2="1" tag="852">
             <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007922-1</marc:subfield>
+            <marc:subfield code="h">007226-5</marc:subfield>
             <marc:subfield code="p">reel 1</marc:subfield>
-            <marc:subfield code="x">39002143361492</marc:subfield>
+            <marc:subfield code="x">39002143430594</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="AVA">
-            <marc:subfield code="0">991011410271408651</marc:subfield>
-            <marc:subfield code="8">221262539140008651</marc:subfield>
+            <marc:subfield code="0">991011418733708651</marc:subfield>
+            <marc:subfield code="8">221265504550008651</marc:subfield>
             <marc:subfield code="a">01YALE_INST</marc:subfield>
             <marc:subfield code="b">lsf</marc:subfield>
             <marc:subfield code="c">Remote (LSF) - Film Archive - Film</marc:subfield>
@@ -51,7 +55,7 @@
           </marc:datafield>
         </marc:record>
       </recordData>
-      <recordIdentifier>991011410271408651</recordIdentifier>
+      <recordIdentifier>991011418733708651</recordIdentifier>
       <recordPosition>1</recordPosition>
     </record>
     <record>
@@ -59,38 +63,42 @@
       <recordPacking>xml</recordPacking>
       <recordData>
         <marc:record>
-          <marc:leader>00406ngm a22001335a 4500</marc:leader>
-          <marc:controlfield tag="001">991011410271308651</marc:controlfield>
-          <marc:controlfield tag="008">261116s1970    xx |          000 m|und d</marc:controlfield>
+          <marc:leader>00402ngm a22001455a 4500</marc:leader>
+          <marc:controlfield tag="001">991011418733808651</marc:controlfield>
+          <marc:controlfield tag="008">261214s1976    xx |          000 m|und d</marc:controlfield>
           <marc:datafield ind1=" " ind2=" " tag="099">
-            <marc:subfield code="a">007923-1</marc:subfield>
+            <marc:subfield code="a">007226-4</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="0" ind2="0" tag="245">
-            <marc:subfield code="a">[Home Movies -- Emmons, C. 02. Nepal, India, 1970]</marc:subfield>
+            <marc:subfield code="a">Jocko's New Haven</marc:subfield>
             <marc:subfield code="h">[motion picture].</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2="3" tag="264">
-            <marc:subfield code="c">1970.</marc:subfield>
+            <marc:subfield code="c">1976.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="300">
             <marc:subfield code="a">1 reel ;</marc:subfield>
-            <marc:subfield code="c">8mm.</marc:subfield>
+            <marc:subfield code="c">16mm.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="500">
-            <marc:subfield code="a">Color MOS Orig. Rev. Pos.</marc:subfield>
+            <marc:subfield code="a">Optical Track Negative.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="506">
             <marc:subfield code="a">Usage restricted.</marc:subfield>
           </marc:datafield>
+          <marc:datafield ind1="1" ind2=" " tag="700">
+            <marc:subfield code="a">Leger, Jackie</marc:subfield>
+            <marc:subfield code="9">no_linkage</marc:subfield>
+          </marc:datafield>
           <marc:datafield ind1="8" ind2="1" tag="852">
             <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007923-1</marc:subfield>
+            <marc:subfield code="h">007226-4</marc:subfield>
             <marc:subfield code="p">reel 1</marc:subfield>
-            <marc:subfield code="x">39002143361500</marc:subfield>
+            <marc:subfield code="x">39002143430628</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="AVA">
-            <marc:subfield code="0">991011410271308651</marc:subfield>
-            <marc:subfield code="8">221262539110008651</marc:subfield>
+            <marc:subfield code="0">991011418733808651</marc:subfield>
+            <marc:subfield code="8">221265504410008651</marc:subfield>
             <marc:subfield code="a">01YALE_INST</marc:subfield>
             <marc:subfield code="b">lsf</marc:subfield>
             <marc:subfield code="c">Remote (LSF) - Film Archive - Film</marc:subfield>
@@ -105,7 +113,7 @@
           </marc:datafield>
         </marc:record>
       </recordData>
-      <recordIdentifier>991011410271308651</recordIdentifier>
+      <recordIdentifier>991011418733808651</recordIdentifier>
       <recordPosition>2</recordPosition>
     </record>
     <record>
@@ -113,38 +121,42 @@
       <recordPacking>xml</recordPacking>
       <recordData>
         <marc:record>
-          <marc:leader>00406ngm a22001335a 4500</marc:leader>
-          <marc:controlfield tag="001">991011410271208651</marc:controlfield>
-          <marc:controlfield tag="008">261116s1964    xx |          000 m|und d</marc:controlfield>
+          <marc:leader>00400ngm a22001455a 4500</marc:leader>
+          <marc:controlfield tag="001">991011418733908651</marc:controlfield>
+          <marc:controlfield tag="008">261214s1976    xx |          000 m|und d</marc:controlfield>
           <marc:datafield ind1=" " ind2=" " tag="099">
-            <marc:subfield code="a">007924-1</marc:subfield>
+            <marc:subfield code="a">007226-3</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="0" ind2="0" tag="245">
-            <marc:subfield code="a">[Home Movies -- Emmons, C. 03. Garden party, 1964]</marc:subfield>
+            <marc:subfield code="a">Jocko's New Haven</marc:subfield>
             <marc:subfield code="h">[motion picture].</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2="3" tag="264">
-            <marc:subfield code="c">1964.</marc:subfield>
+            <marc:subfield code="c">1976.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="300">
             <marc:subfield code="a">1 reel ;</marc:subfield>
-            <marc:subfield code="c">8mm.</marc:subfield>
+            <marc:subfield code="c">16mm.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="500">
-            <marc:subfield code="a">Color MOS Orig. Rev. Pos.</marc:subfield>
+            <marc:subfield code="a">BW MOS Dupe Negative.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="506">
             <marc:subfield code="a">Usage restricted.</marc:subfield>
           </marc:datafield>
+          <marc:datafield ind1="1" ind2=" " tag="700">
+            <marc:subfield code="a">Leger, Jackie</marc:subfield>
+            <marc:subfield code="9">no_linkage</marc:subfield>
+          </marc:datafield>
           <marc:datafield ind1="8" ind2="1" tag="852">
             <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007924-1</marc:subfield>
+            <marc:subfield code="h">007226-3</marc:subfield>
             <marc:subfield code="p">reel 1</marc:subfield>
-            <marc:subfield code="x">39002143361518</marc:subfield>
+            <marc:subfield code="x">39002143430636</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="AVA">
-            <marc:subfield code="0">991011410271208651</marc:subfield>
-            <marc:subfield code="8">221262539080008651</marc:subfield>
+            <marc:subfield code="0">991011418733908651</marc:subfield>
+            <marc:subfield code="8">221265504440008651</marc:subfield>
             <marc:subfield code="a">01YALE_INST</marc:subfield>
             <marc:subfield code="b">lsf</marc:subfield>
             <marc:subfield code="c">Remote (LSF) - Film Archive - Film</marc:subfield>
@@ -159,7 +171,7 @@
           </marc:datafield>
         </marc:record>
       </recordData>
-      <recordIdentifier>991011410271208651</recordIdentifier>
+      <recordIdentifier>991011418733908651</recordIdentifier>
       <recordPosition>3</recordPosition>
     </record>
     <record>
@@ -167,45 +179,79 @@
       <recordPacking>xml</recordPacking>
       <recordData>
         <marc:record>
-          <marc:leader>00406ngm a22001335a 4500</marc:leader>
-          <marc:controlfield tag="001">991011410271108651</marc:controlfield>
-          <marc:controlfield tag="008">261116s1977    xx |          000 m|und d</marc:controlfield>
+          <marc:leader>00711ngm a22002055a 4500</marc:leader>
+          <marc:controlfield tag="001">991011418733608651</marc:controlfield>
+          <marc:controlfield tag="008">261214s1970    xx |          000 m|und d</marc:controlfield>
           <marc:datafield ind1=" " ind2=" " tag="099">
-            <marc:subfield code="a">007925-1</marc:subfield>
+            <marc:subfield code="a">007931-1</marc:subfield>
           </marc:datafield>
-          <marc:datafield ind1="0" ind2="0" tag="245">
-            <marc:subfield code="a">[Home Movies -- Emmons, C. 04. Beach scenes, 1977]</marc:subfield>
+          <marc:datafield ind1="0" ind2="4" tag="245">
+            <marc:subfield code="a">The Man Who Left His Will on Film</marc:subfield>
             <marc:subfield code="h">[motion picture].</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2="3" tag="264">
-            <marc:subfield code="c">1977.</marc:subfield>
+            <marc:subfield code="c">1970.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="300">
-            <marc:subfield code="a">1 reel ;</marc:subfield>
-            <marc:subfield code="c">8mm.</marc:subfield>
+            <marc:subfield code="a">6 reels ;</marc:subfield>
+            <marc:subfield code="c">35mm.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="500">
-            <marc:subfield code="a">Color MOS Orig. Rev. Pos.</marc:subfield>
+            <marc:subfield code="a">BW Composite Print.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="506">
             <marc:subfield code="a">Usage restricted.</marc:subfield>
           </marc:datafield>
+          <marc:datafield ind1="1" ind2=" " tag="700">
+            <marc:subfield code="a">Oshima, Nagisa</marc:subfield>
+            <marc:subfield code="9">no_linkage</marc:subfield>
+          </marc:datafield>
           <marc:datafield ind1="8" ind2="1" tag="852">
             <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007925-1</marc:subfield>
+            <marc:subfield code="h">007931-1</marc:subfield>
             <marc:subfield code="p">reel 1</marc:subfield>
-            <marc:subfield code="x">39002143361526</marc:subfield>
+            <marc:subfield code="x">39002143361617</marc:subfield>
+          </marc:datafield>
+          <marc:datafield ind1="8" ind2="1" tag="852">
+            <marc:subfield code="b">lsffsfilm</marc:subfield>
+            <marc:subfield code="h">007931-1</marc:subfield>
+            <marc:subfield code="p">reel 2</marc:subfield>
+            <marc:subfield code="x">39002143361625</marc:subfield>
+          </marc:datafield>
+          <marc:datafield ind1="8" ind2="1" tag="852">
+            <marc:subfield code="b">lsffsfilm</marc:subfield>
+            <marc:subfield code="h">007931-1</marc:subfield>
+            <marc:subfield code="p">reel 3</marc:subfield>
+            <marc:subfield code="x">39002143361633</marc:subfield>
+          </marc:datafield>
+          <marc:datafield ind1="8" ind2="1" tag="852">
+            <marc:subfield code="b">lsffsfilm</marc:subfield>
+            <marc:subfield code="h">007931-1</marc:subfield>
+            <marc:subfield code="p">reel 4</marc:subfield>
+            <marc:subfield code="x">39002143361641</marc:subfield>
+          </marc:datafield>
+          <marc:datafield ind1="8" ind2="1" tag="852">
+            <marc:subfield code="b">lsffsfilm</marc:subfield>
+            <marc:subfield code="h">007931-1</marc:subfield>
+            <marc:subfield code="p">reel 5</marc:subfield>
+            <marc:subfield code="x">39002143361658</marc:subfield>
+          </marc:datafield>
+          <marc:datafield ind1="8" ind2="1" tag="852">
+            <marc:subfield code="b">lsffsfilm</marc:subfield>
+            <marc:subfield code="h">007931-1</marc:subfield>
+            <marc:subfield code="p">reel 6</marc:subfield>
+            <marc:subfield code="x">39002143361666</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="AVA">
-            <marc:subfield code="0">991011410271108651</marc:subfield>
-            <marc:subfield code="8">221262539050008651</marc:subfield>
+            <marc:subfield code="0">991011418733608651</marc:subfield>
+            <marc:subfield code="8">221265504520008651</marc:subfield>
             <marc:subfield code="a">01YALE_INST</marc:subfield>
             <marc:subfield code="b">lsf</marc:subfield>
             <marc:subfield code="c">Remote (LSF) - Film Archive - Film</marc:subfield>
             <marc:subfield code="e">available</marc:subfield>
-            <marc:subfield code="f">1</marc:subfield>
+            <marc:subfield code="f">6</marc:subfield>
             <marc:subfield code="g">0</marc:subfield>
-            <marc:subfield code="v">from:reel 1 until:reel 1</marc:subfield>
+            <marc:subfield code="v">from:reel 1 until:reel 6</marc:subfield>
             <marc:subfield code="j">lsffsfilm</marc:subfield>
             <marc:subfield code="k">8</marc:subfield>
             <marc:subfield code="p">1</marc:subfield>
@@ -213,7 +259,7 @@
           </marc:datafield>
         </marc:record>
       </recordData>
-      <recordIdentifier>991011410271108651</recordIdentifier>
+      <recordIdentifier>991011418733608651</recordIdentifier>
       <recordPosition>4</recordPosition>
     </record>
     <record>
@@ -221,38 +267,42 @@
       <recordPacking>xml</recordPacking>
       <recordData>
         <marc:record>
-          <marc:leader>00403ngm a22001335a 4500</marc:leader>
-          <marc:controlfield tag="001">991011410271008651</marc:controlfield>
-          <marc:controlfield tag="008">261116s1963    xx |          000 m|und d</marc:controlfield>
+          <marc:leader>00395ngm a22001455a 4500</marc:leader>
+          <marc:controlfield tag="001">991011418733308651</marc:controlfield>
+          <marc:controlfield tag="008">261214s1971    xx |          000 m|und d</marc:controlfield>
           <marc:datafield ind1=" " ind2=" " tag="099">
-            <marc:subfield code="a">007926-1</marc:subfield>
+            <marc:subfield code="a">007356-6</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="0" ind2="0" tag="245">
-            <marc:subfield code="a">[Home Movies -- Emmons, C. 05. "Puppies," 1963]</marc:subfield>
+            <marc:subfield code="a">Sunday Morning</marc:subfield>
             <marc:subfield code="h">[motion picture].</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2="3" tag="264">
-            <marc:subfield code="c">1963.</marc:subfield>
+            <marc:subfield code="c">1971.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="300">
             <marc:subfield code="a">1 reel ;</marc:subfield>
-            <marc:subfield code="c">8mm.</marc:subfield>
+            <marc:subfield code="c">16mm.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="500">
-            <marc:subfield code="a">Color MOS Orig. Rev. Pos.</marc:subfield>
+            <marc:subfield code="a">BW Composite Print.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="506">
             <marc:subfield code="a">Usage restricted.</marc:subfield>
           </marc:datafield>
+          <marc:datafield ind1="1" ind2=" " tag="700">
+            <marc:subfield code="a">Leger, Jackie</marc:subfield>
+            <marc:subfield code="9">no_linkage</marc:subfield>
+          </marc:datafield>
           <marc:datafield ind1="8" ind2="1" tag="852">
             <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007926-1</marc:subfield>
+            <marc:subfield code="h">007356-6</marc:subfield>
             <marc:subfield code="p">reel 1</marc:subfield>
-            <marc:subfield code="x">39002143361534</marc:subfield>
+            <marc:subfield code="x">39002143430586</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="AVA">
-            <marc:subfield code="0">991011410271008651</marc:subfield>
-            <marc:subfield code="8">221262539020008651</marc:subfield>
+            <marc:subfield code="0">991011418733308651</marc:subfield>
+            <marc:subfield code="8">221265504320008651</marc:subfield>
             <marc:subfield code="a">01YALE_INST</marc:subfield>
             <marc:subfield code="b">lsf</marc:subfield>
             <marc:subfield code="c">Remote (LSF) - Film Archive - Film</marc:subfield>
@@ -267,7 +317,7 @@
           </marc:datafield>
         </marc:record>
       </recordData>
-      <recordIdentifier>991011410271008651</recordIdentifier>
+      <recordIdentifier>991011418733308651</recordIdentifier>
       <recordPosition>5</recordPosition>
     </record>
     <record>
@@ -275,325 +325,49 @@
       <recordPacking>xml</recordPacking>
       <recordData>
         <marc:record>
-          <marc:leader>03210ngm a22006975a 4500</marc:leader>
-          <marc:controlfield tag="001">991011410270908651</marc:controlfield>
-          <marc:controlfield tag="008">261116s1980    xx |          000 m|und d</marc:controlfield>
+          <marc:leader>00399ngm a22001455a 4500</marc:leader>
+          <marc:controlfield tag="001">991011418733408651</marc:controlfield>
+          <marc:controlfield tag="008">261214s1971    xx |          000 m|und d</marc:controlfield>
           <marc:datafield ind1=" " ind2=" " tag="099">
-            <marc:subfield code="a">007824-2</marc:subfield>
+            <marc:subfield code="a">007356-5</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="0" ind2="0" tag="245">
-            <marc:subfield code="a">San Man [ -- PRODUCTION ELEMENTS]</marc:subfield>
+            <marc:subfield code="a">Sunday Morning</marc:subfield>
             <marc:subfield code="h">[motion picture].</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2="3" tag="264">
-            <marc:subfield code="c">1980.</marc:subfield>
+            <marc:subfield code="c">1971.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="300">
-            <marc:subfield code="a">47 reels ;</marc:subfield>
-            <marc:subfield code="c">1/4" tape.</marc:subfield>
+            <marc:subfield code="a">1 reel ;</marc:subfield>
+            <marc:subfield code="c">16mm.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="500">
-            <marc:subfield code="a">Magnetic Tape.</marc:subfield>
+            <marc:subfield code="a">Optical Track Negative.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="506">
             <marc:subfield code="a">Usage restricted.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="1" ind2=" " tag="700">
-            <marc:subfield code="a">Doob, Nicholas</marc:subfield>
+            <marc:subfield code="a">Leger, Jackie</marc:subfield>
             <marc:subfield code="9">no_linkage</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="8" ind2="1" tag="852">
             <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
+            <marc:subfield code="h">007356-5</marc:subfield>
             <marc:subfield code="p">reel 1</marc:subfield>
-            <marc:subfield code="x">39002143361021</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 2</marc:subfield>
-            <marc:subfield code="x">39002143361039</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 3</marc:subfield>
-            <marc:subfield code="x">39002143361047</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 4</marc:subfield>
-            <marc:subfield code="x">39002143361054</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 5</marc:subfield>
-            <marc:subfield code="x">39002143361062</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 6</marc:subfield>
-            <marc:subfield code="x">39002143361070</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 7</marc:subfield>
-            <marc:subfield code="x">39002143361088</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 8</marc:subfield>
-            <marc:subfield code="x">39002143361096</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 9</marc:subfield>
-            <marc:subfield code="x">39002143361104</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 10</marc:subfield>
-            <marc:subfield code="x">39002143361112</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 11</marc:subfield>
-            <marc:subfield code="x">39002143361120</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 12</marc:subfield>
-            <marc:subfield code="x">39002143361138</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 13</marc:subfield>
-            <marc:subfield code="x">39002143361146</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 14</marc:subfield>
-            <marc:subfield code="x">39002143361153</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 15</marc:subfield>
-            <marc:subfield code="x">39002143361161</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 16</marc:subfield>
-            <marc:subfield code="x">39002143361179</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 17</marc:subfield>
-            <marc:subfield code="x">39002143361187</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 18</marc:subfield>
-            <marc:subfield code="x">39002143361195</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 19</marc:subfield>
-            <marc:subfield code="x">39002143361203</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 20</marc:subfield>
-            <marc:subfield code="x">39002143361211</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 21</marc:subfield>
-            <marc:subfield code="x">39002143361229</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 22</marc:subfield>
-            <marc:subfield code="x">39002143361237</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 23</marc:subfield>
-            <marc:subfield code="x">39002143361245</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 24</marc:subfield>
-            <marc:subfield code="x">39002143361252</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 25</marc:subfield>
-            <marc:subfield code="x">39002143361260</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 26</marc:subfield>
-            <marc:subfield code="x">39002143361278</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 27</marc:subfield>
-            <marc:subfield code="x">39002143361286</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 28</marc:subfield>
-            <marc:subfield code="x">39002143361294</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 29</marc:subfield>
-            <marc:subfield code="x">39002143361302</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 30</marc:subfield>
-            <marc:subfield code="x">39002143361310</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 31</marc:subfield>
-            <marc:subfield code="x">39002143361328</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 32</marc:subfield>
-            <marc:subfield code="x">39002143361336</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 33</marc:subfield>
-            <marc:subfield code="x">39002143361344</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 34</marc:subfield>
-            <marc:subfield code="x">39002143361351</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 35</marc:subfield>
-            <marc:subfield code="x">39002143361369</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 36</marc:subfield>
-            <marc:subfield code="x">39002143361377</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 37</marc:subfield>
-            <marc:subfield code="x">39002143361385</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 38</marc:subfield>
-            <marc:subfield code="x">39002143361393</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 39</marc:subfield>
-            <marc:subfield code="x">39002143361401</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 40</marc:subfield>
-            <marc:subfield code="x">39002143361419</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 41</marc:subfield>
-            <marc:subfield code="x">39002143361427</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 42</marc:subfield>
-            <marc:subfield code="x">39002143361435</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 43</marc:subfield>
-            <marc:subfield code="x">39002143361443</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 44</marc:subfield>
-            <marc:subfield code="x">39002143361450</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 45</marc:subfield>
-            <marc:subfield code="x">39002143361468</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 46</marc:subfield>
-            <marc:subfield code="x">39002143361476</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007824-2</marc:subfield>
-            <marc:subfield code="p">reel 47</marc:subfield>
-            <marc:subfield code="x">39002143361484</marc:subfield>
+            <marc:subfield code="x">39002143430602</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="AVA">
-            <marc:subfield code="0">991011410270908651</marc:subfield>
-            <marc:subfield code="8">221262538990008651</marc:subfield>
+            <marc:subfield code="0">991011418733408651</marc:subfield>
+            <marc:subfield code="8">221265504350008651</marc:subfield>
             <marc:subfield code="a">01YALE_INST</marc:subfield>
             <marc:subfield code="b">lsf</marc:subfield>
             <marc:subfield code="c">Remote (LSF) - Film Archive - Film</marc:subfield>
             <marc:subfield code="e">available</marc:subfield>
-            <marc:subfield code="f">47</marc:subfield>
+            <marc:subfield code="f">1</marc:subfield>
             <marc:subfield code="g">0</marc:subfield>
-            <marc:subfield code="v">from:reel 1 until:reel 47</marc:subfield>
+            <marc:subfield code="v">from:reel 1 until:reel 1</marc:subfield>
             <marc:subfield code="j">lsffsfilm</marc:subfield>
             <marc:subfield code="k">8</marc:subfield>
             <marc:subfield code="p">1</marc:subfield>
@@ -601,7 +375,7 @@
           </marc:datafield>
         </marc:record>
       </recordData>
-      <recordIdentifier>991011410270908651</recordIdentifier>
+      <recordIdentifier>991011418733408651</recordIdentifier>
       <recordPosition>6</recordPosition>
     </record>
     <record>
@@ -609,42 +383,42 @@
       <recordPacking>xml</recordPacking>
       <recordData>
         <marc:record>
-          <marc:leader>00406ngm a22001455a 4500</marc:leader>
-          <marc:controlfield tag="001">991011410270708651</marc:controlfield>
-          <marc:controlfield tag="008">261116s1968    xx |          000 m|und d</marc:controlfield>
+          <marc:leader>00397ngm a22001455a 4500</marc:leader>
+          <marc:controlfield tag="001">991011418733508651</marc:controlfield>
+          <marc:controlfield tag="008">261214s1971    xx |          000 m|und d</marc:controlfield>
           <marc:datafield ind1=" " ind2=" " tag="099">
-            <marc:subfield code="a">007921-2</marc:subfield>
+            <marc:subfield code="a">007356-4</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="0" ind2="0" tag="245">
-            <marc:subfield code="a">State Street: A Celebration</marc:subfield>
+            <marc:subfield code="a">Sunday Morning</marc:subfield>
             <marc:subfield code="h">[motion picture].</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2="3" tag="264">
-            <marc:subfield code="c">1968.</marc:subfield>
+            <marc:subfield code="c">1971.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="300">
             <marc:subfield code="a">1 reel ;</marc:subfield>
             <marc:subfield code="c">16mm.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="500">
-            <marc:subfield code="a">BW Composite Print.</marc:subfield>
+            <marc:subfield code="a">BW MOS Dupe Negative.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="506">
             <marc:subfield code="a">Usage restricted.</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="1" ind2=" " tag="700">
-            <marc:subfield code="a">Schlaifer, Peter</marc:subfield>
+            <marc:subfield code="a">Leger, Jackie</marc:subfield>
             <marc:subfield code="9">no_linkage</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1="8" ind2="1" tag="852">
             <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007921-2</marc:subfield>
+            <marc:subfield code="h">007356-4</marc:subfield>
             <marc:subfield code="p">reel 1</marc:subfield>
-            <marc:subfield code="x">39002143361542</marc:subfield>
+            <marc:subfield code="x">39002143430610</marc:subfield>
           </marc:datafield>
           <marc:datafield ind1=" " ind2=" " tag="AVA">
-            <marc:subfield code="0">991011410270708651</marc:subfield>
-            <marc:subfield code="8">221262538470008651</marc:subfield>
+            <marc:subfield code="0">991011418733508651</marc:subfield>
+            <marc:subfield code="8">221265504380008651</marc:subfield>
             <marc:subfield code="a">01YALE_INST</marc:subfield>
             <marc:subfield code="b">lsf</marc:subfield>
             <marc:subfield code="c">Remote (LSF) - Film Archive - Film</marc:subfield>
@@ -659,65 +433,7 @@
           </marc:datafield>
         </marc:record>
       </recordData>
-      <recordIdentifier>991011410270708651</recordIdentifier>
+      <recordIdentifier>991011418733508651</recordIdentifier>
       <recordPosition>7</recordPosition>
-    </record>
-    <record>
-      <recordSchema>marcxml</recordSchema>
-      <recordPacking>xml</recordPacking>
-      <recordData>
-        <marc:record>
-          <marc:leader>00406ngm a22001455a 4500</marc:leader>
-          <marc:controlfield tag="001">991011410270808651</marc:controlfield>
-          <marc:controlfield tag="008">261116s1968    xx |          000 m|und d</marc:controlfield>
-          <marc:datafield ind1=" " ind2=" " tag="099">
-            <marc:subfield code="a">007921-1</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="0" ind2="0" tag="245">
-            <marc:subfield code="a">State Street: A Celebration</marc:subfield>
-            <marc:subfield code="h">[motion picture].</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1=" " ind2="3" tag="264">
-            <marc:subfield code="c">1968.</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1=" " ind2=" " tag="300">
-            <marc:subfield code="a">1 reel ;</marc:subfield>
-            <marc:subfield code="c">16mm.</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1=" " ind2=" " tag="500">
-            <marc:subfield code="a">BW Composite Print.</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1=" " ind2=" " tag="506">
-            <marc:subfield code="a">Usage restricted.</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="1" ind2=" " tag="700">
-            <marc:subfield code="a">Schlaifer, Peter</marc:subfield>
-            <marc:subfield code="9">no_linkage</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1="8" ind2="1" tag="852">
-            <marc:subfield code="b">lsffsfilm</marc:subfield>
-            <marc:subfield code="h">007921-1</marc:subfield>
-            <marc:subfield code="p">reel 1</marc:subfield>
-            <marc:subfield code="x">39002143361559</marc:subfield>
-          </marc:datafield>
-          <marc:datafield ind1=" " ind2=" " tag="AVA">
-            <marc:subfield code="0">991011410270808651</marc:subfield>
-            <marc:subfield code="8">221262538500008651</marc:subfield>
-            <marc:subfield code="a">01YALE_INST</marc:subfield>
-            <marc:subfield code="b">lsf</marc:subfield>
-            <marc:subfield code="c">Remote (LSF) - Film Archive - Film</marc:subfield>
-            <marc:subfield code="e">available</marc:subfield>
-            <marc:subfield code="f">1</marc:subfield>
-            <marc:subfield code="g">0</marc:subfield>
-            <marc:subfield code="v">from:reel 1 until:reel 1</marc:subfield>
-            <marc:subfield code="j">lsffsfilm</marc:subfield>
-            <marc:subfield code="k">8</marc:subfield>
-            <marc:subfield code="p">1</marc:subfield>
-            <marc:subfield code="q">Library Shelving Facility</marc:subfield>
-          </marc:datafield>
-        </marc:record>
-      </recordData>
-      <recordIdentifier>991011410270808651</recordIdentifier>
-      <recordPosition>8</recordPosition>
     </record>
   </records></searchRetrieveResponse>
